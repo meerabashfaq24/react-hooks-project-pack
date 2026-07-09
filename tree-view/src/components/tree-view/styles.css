@@ -1,0 +1,30 @@
+.tree-view-container {
+  min-height: 100vh;
+  width: 350px;
+  background: #614101;
+  padding: 20px;
+}
+
+.menu-list-container {
+  list-style: none;
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  color: white;
+}
+
+.menu-item p {
+  margin: 8px 0;
+  font-size: 18px;
+}
+
+.menu-item span {
+  display: flex;
+  align-items: center;
+}
